@@ -15,6 +15,8 @@ LINE = (
 
 
 def main() -> None:
+    # Gate: one line, 1-160 characters. This line is exactly 100.
+    assert "\n" not in LINE
     assert 1 <= len(LINE) <= 160, len(LINE)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
